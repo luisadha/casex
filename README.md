@@ -11,9 +11,7 @@ CigarettesAfterSex Online Prompt minimal for Termux
   
 ## Installation
 
-```sh mkdir -p $GOPATH/src/github.com/luisadha
-cd $GOPATH/src/github.com/luisadha
-
+```sh
 git clone https://github.com/luisadha/casex.git
 cd casex
 
